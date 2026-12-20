@@ -6,6 +6,10 @@ SureA11y is an open-source family of accessibility testing packages built around
 
 It automates what can be determined objectively and makes the limits of that automation explicit. Instead of hiding uncertain cases, it distinguishes between what **fails**, what **passes**, what **can't be determined automatically**, and what **doesn't apply**.
 
+*Sure* means certain about what is known, and honest about what isn't.
+
+**About the name.** SureA11y is read "sure ally". "a11y" is the usual shorthand for accessibility: an a, the eleven letters in between, and a y. Written with 11, it also looks like "ally". So the name says two things at once: a dependable ally for the teams doing the work, and a reminder to make sure accessibility is part of the product from the start, considered early and in design rather than added at the end.
+
 [Website & documentation](https://surea11y.dev/) · [Getting started](https://surea11y.dev/getting-started/)
 
 ## The engine
