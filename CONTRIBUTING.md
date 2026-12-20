@@ -5,6 +5,9 @@ carry its own `CONTRIBUTING.md`. [`@surea11y/core`](https://github.com/SureA11y/
 has its own, covering rule authoring and the engine's non-negotiables — read
 that one before touching a rule.
 
+Questions are welcome. If you're not sure where something belongs, open an
+issue and ask.
+
 ## Before opening a pull request
 
 Run the test suite and make sure it is green. Keep commits focused, one logical
